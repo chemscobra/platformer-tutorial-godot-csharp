@@ -1,0 +1,17 @@
+[gd_scene load_steps=3 format=3 uid="uid://c6k5bn7eg5o3o"]
+
+[ext_resource type="Texture2D" uid="uid://07b7jgo3j2py" path="res://assets/character.svg" id="1_p0vlq"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_p0vlq"]
+radius = 23.0
+height = 94.0
+
+[node name="Player" type="CharacterBody2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_p0vlq")
+region_enabled = true
+region_rect = Rect2(88, 0, 82, 97)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CapsuleShape2D_p0vlq")
